@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    background: black;
+    overflow: hidden;
+}
+
+/* coração */
+.heart {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 120px;
+    height: 120px;
+    background: #ff1a4d;
+    transform: translate(-50%, -50%) rotate(-45deg);
+
+    box-shadow: 0 0 20px #ff1a4d;
+}
+
+.heart::before,
+.heart::after {
+    content: "";
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background: #ff1a4d;
+    border-radius: 50%;
+}
+
+.heart::before { top: -60px; }
+.heart::after { left: 60px; }
+
+@keyframes pulsar {
+    0% { transform: translate(-50%, -50%) scale(1) rotate(-45deg); }
+    50% { transform: translate(-50%, -50%) scale(1.3) rotate(-45deg); }
+    100% { transform: translate(-50%, -50%) scale(1) rotate(-45deg); }
+}
+
+/* canvas */
+canvas {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+}
+
+/* texto */
+.texto-galaxia {
+    position: fixed;
+    top: 15%;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 8vw;
+    font-family: 'Great Vibes', cursive;
+    text-shadow: 0 0 20px #4da6ff;
+}

@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: black;
+}
+
+/* GIF fundo */
+.background {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url('https://i.pinimg.com/originals/af/eb/5a/afeb5a19e2588c16c2e63e2b62f7e265.gif') center/cover;
+    opacity: 0.6;
+    z-index: -1;
+}
+
+/* texto créditos */
+.credits {
+    position: absolute;
+    bottom: -120%;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 4vw;
+    animation: subir 30s linear forwards;
+}
+
+@keyframes subir {
+    from { bottom: -120%; }
+    to { bottom: 120%; }
+}
+
+/* botão neon */
+.botao {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    max-width: 300px;
+    padding: 15px;
+
+    background: rgba(255, 77, 109, 0.1);
+    border: 2px solid #ff4d6d;
+    border-radius: 12px;
+
+    color: white;
+    font-size: 18px;
+
+    box-shadow: 0 0 20px #ff4d6d;
+}
